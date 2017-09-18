@@ -127,6 +127,7 @@ class CustomParser : Parser<string>
 `Context.Source`プロパティが返す`Reader`クラスは`System.IO.TextReader`を大幅に機能拡張したクラスです。
 このクラスは`Mark/Reset/Unmark`という一連のメソッドで読み込みのUNDOをサポートし、
 `Capture`メソッドで直近`Mark`した文字位置から現在の文字位置までの文字列の取得をサポートします。
+`Context`と`Reader`については[こちら](https://github.com/unclazz/Unclazz.Parsec/wiki/Reader-And-Context)のページでも説明を加えています。
 
 独自のパーサーを実装する場合この`Reader`からいくばくかの文字を読み取って、
 その内容に応じて何かしらのチェックや変換の処理を行うことになるでしょう。
