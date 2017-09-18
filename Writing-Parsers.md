@@ -115,7 +115,7 @@ class CustomParser : Parser<string>
 	protected override ResultCore<string> DoParse(Context ctx)
 	{
 		// ...ここに独自のパースロジック...
-		// ...inputから文字を読み、何かしらのチェックや変換を行う...
+		// ...ctx.Source = Readerから文字を読み、何かしらのチェックや変換を行う...
 
 		// パースの結果を呼び出し元に返す
 		return Success(value);
@@ -123,7 +123,8 @@ class CustomParser : Parser<string>
 }
 ```
 
-今更の説明ですが`Reader`は`System.IO.TextReader`を大幅に機能拡張したクラスです。
+`DoParse(...)`の引数である`Context`は入力データソースへのアクセスを提供します。
+`Context.Source`プロパティが返す`Reader`クラスは`System.IO.TextReader`を大幅に機能拡張したクラスです。
 このクラスは`Mark/Reset/Unmark`という一連のメソッドで読み込みのUNDOをサポートし、
 `Capture`メソッドで直近`Mark`した文字位置から現在の文字位置までの文字列の取得をサポートします。
 
