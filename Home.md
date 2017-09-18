@@ -22,7 +22,7 @@
 
 ライブラリのユーザ開発者は抽象クラス`Parser<T>`・`Parser`の派生クラスを実装するか、
 `Parsers`ユーティリティが提供する静的ファクトリーメソッドを通じて得られる定義済みパーサーを組み合わせてパーサーを実装します。
-パーサーの実装方法について詳しくは[パーサーを組み立てる](https://github.com/mizukyf/Unclazz.Parsec/wiki/Writing-Parsers)ページを参照してください。
+パーサーの実装方法について詳しくは[パーサーを組み立てる](https://github.com/unclazz/Unclazz.Parsec/wiki/Writing-Parsers)ページを参照してください。
 
-`Parser<T>`・`Parser`が公開するファクトリーメソッドについては[ファクトリーメソッド](https://github.com/mizukyf/Unclazz.Parsec/wiki/Factory-Methods)に主要なものの一覧があります。
-いくつかのファクトリーの引数として使用する文字クラスについては[文字クラス](https://github.com/mizukyf/Unclazz.Parsec/wiki/Character-Classes)のページを参照してください。
+`Parser<T>`・`Parser`が公開するファクトリーメソッドについては[ファクトリーメソッド](https://github.com/unclazz/Unclazz.Parsec/wiki/Factory-Methods)に主要なものの一覧があります。
+いくつかのファクトリーの引数として使用する文字クラスについては[文字クラス](https://github.com/unclazz/Unclazz.Parsec/wiki/Character-Classes)のページを参照してください。
