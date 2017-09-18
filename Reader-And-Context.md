@@ -30,7 +30,7 @@ Javaにおける`Reader`クラスのように`Mark`と`Reset`の機能を持つ�
 
 ```cs
 var reader = Reader.From(...);
-var context = rdr.ToContext(c => c.SetLogAppender(Console.WriteLine));
+var context = reader.ToContext(c => c.SetLogAppender(Console.WriteLine));
 var parser = ...;
 var result = parser.Parse(context);
 ```
